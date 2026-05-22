@@ -12,7 +12,10 @@
     "eval": "tsx scripts/eval.ts"
   },
   "dependencies": {
+    "@langchain/core": "^1.1.48",
+    "@langchain/groq": "^1.2.1",
     "cheerio": "^1.0.0",
+    "langchain": "^1.4.2",
     "next": "^15.3.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
@@ -25,4 +28,3 @@
     "typescript": "^5.8.3"
   }
 }
-

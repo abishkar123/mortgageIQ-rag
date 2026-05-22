@@ -17,10 +17,6 @@ export type CorpusDocument = {
   chunks: CorpusChunk[];
 };
 
-export type RetrievedChunk = CorpusChunk & {
-  score: number;
-};
-
 export type ChatResult = {
   answer: string;
   sources: string[];
@@ -31,4 +27,3 @@ export type EvalCase = {
   question: string;
   groundTruth: string;
 };
-
